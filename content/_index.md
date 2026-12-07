@@ -85,6 +85,7 @@ Read [today's daily bible passage](../about/daily-bible-reading). This collectio
 <br>
 
 {{< gallery >}}
+<img src="gallery/carol-service-2026.png" alt="Carol Service" />
 <img src="gallery/craft-group.png" alt="Craft Group" />
 <img src="gallery/featureseniorsbingo.JPG" alt="Seniors Bingo" />
 <img src="gallery/book-club.png" alt="Book Club" />
