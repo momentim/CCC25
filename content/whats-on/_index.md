@@ -35,7 +35,7 @@ th, td {
 | **Crossroads Addiction Group** | **Wed 10:30-11:30am** | **[Church](../../../contact/#charleston-community-church)** |
 | **[Senior's Lunch Club](/whats-on/seniors-lunch)** | **1st Wed of month @ 12:00** | **[Church](../../../contact/#charleston-community-church)** |
 | [Home Bible Study](/whats-on/bible-studies/home-group-bible-study) | 2nd & 4th Wed 7-8pm | [Email to Register](../../../contact/#contact-form) | 
-| **[7 a-side football]** | **Thurs 9-10pm** | **[Change Centre](https://streetsoccerscotland.org/change-is-almost-here/)** | 
+| **7 a-side football** | **Thurs 9-10pm** | **[Change Centre](https://streetsoccerscotland.org/change-is-almost-here/)** | 
 | [Wee Rascals](/whats-on/childrens-activities/toddlers) | Thurs 9-12 | [Church](../../../contact/#charleston-community-church) | 
 | **[Teen's Café](/whats-on/childrens-activities/teens-cafe)** | **Thurs 7-8pm** | **[Church](../../../contact/#charleston-community-church)** | 
 | Men's Prayer Breakfast | Last Sat of month 9-10:30 | [Church](../../../contact/#charleston-community-church) | 
