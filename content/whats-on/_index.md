@@ -25,8 +25,8 @@ th, td {
 
 | **[Church Services](/whats-on/sunday-services)** | **Sunday 10:30am - noon** | **[Community Centre](../../../contact/#charleston-community-centre)** | 
 | :----------------------: | :-----------: | :-----------: |
-| **[Pudding and Prayer]** | Sunday 5 - 6:30pm | [Church](../../../contact/#charleston-community-church) | 
-| **[Charleston Church Youth (CCY)]** | **Sunday 6:30 - 7:30pm** | **[Church](../../../contact/#charleston-community-church)** | 
+| **Pudding and Prayer** | Sunday 5 - 6:30pm | [Church](../../../contact/#charleston-community-church) | 
+| **Charleston Church Youth (CCY)** | **Sunday 6:30 - 7:30pm** | **[Church](../../../contact/#charleston-community-church)** | 
 | [Craft and Cuppa](/whats-on/craft-and-cuppa) | Mon 10 - 12 | [Church](../../../contact/#charleston-community-church) | 
 | **[Book Club](/whats-on/book-club)** | **1st Mon of month @ 5:30** | **[Community Centre](../../../contact/#charleston-community-centre)** | 
 | [Drop In Café](/whats-on/cafes/cafe) | Mon: 3-5pm / Tu: 10-1 / Fr: 12-2 | [Church](../../../contact/#charleston-community-church) | 
